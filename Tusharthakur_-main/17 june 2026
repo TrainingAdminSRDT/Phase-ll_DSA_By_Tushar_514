@@ -1,0 +1,68 @@
+#include <stdio.h>
+
+int main() {
+    int num, originalNum, reversedNum = 0, remainder;
+
+    printf("Enter an integer: ");
+    scanf("%d", &num);
+
+    originalNum = num;
+
+    while (num != 0) {
+        remainder = num % 10
+        reversedNum = reversedNum * 10 + remainder;
+        num = num / 10;
+    }
+
+    if (originalNum == reversedNum)
+        printf("%d is a Palindrome number.\n", originalNum);
+    else
+        printf("%d is not a Palindrome number.\n", originalNum);
+
+    return 0;
+}
+
+...................................................................................................................................................................
+
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int d = sc.nextInt();
+
+        int steps = (d + 4) / 5;   
+
+        System.out.println(steps);
+    }
+}
+
+...................................................................................................................................................................
+
+import java.util.*;
+
+public class Game {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int n = sc.nextInt(); 
+        int turn = 0;
+
+        while (turn < 10) {
+
+           
+            if (n % 3 == 0) {
+                System.out.println("A wins");
+                return;
+            }
+
+           
+            n = n + 1; 
+            turn++;
+        }
+
+     
+        System.out.println("B wins");
+    }
+}

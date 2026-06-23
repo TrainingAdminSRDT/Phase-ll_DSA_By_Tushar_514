@@ -1,0 +1,139 @@
+class Solution {
+    public boolean isPalindrome(int x) {
+        
+        if (x < 0 || (x % 10 == 0 && x != 0)) {
+            return false;
+        }
+  
+        int reversedHalf = 0;
+
+        while (x > reversedHalf) {
+            reversedHalf = reversedHalf * 10 + x % 10;
+            x /= 10;
+        }
+
+        return x == reversedHalf || x == reversedHalf / 10;
+    }
+}
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+
+import java.util.*;
+ class clg{
+    public static void main(String[] args) {
+    Scanner sc=new Scanner(System.in);
+    int steps=0;
+    int count=0;
+    int distance=sc.nextInt();
+    steps=distance/5;
+    if(distance%5==0){
+         count= steps;
+
+    }
+    else{
+        count=steps+1;
+    }
+    System.out.println(count);
+    
+}
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int num = sc.nextInt();
+
+        if (num % 3 == 0) {
+            System.out.print("B wins");
+        } else {
+            System.out.print("A wins");
+        }  
+    }
+}
+
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+import java.util.*;
+
+public class array_input {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in); // array input taken
+        int size = sc.nextInt();
+        int number[] = new int[size]; // array declared
+
+        for (int i = 0; i < size; i++) { // array input taken
+            number[i] = sc.nextInt();
+        }
+
+        for (int i = 0; i < size; i++) {
+            System.out.println(number[i]);
+        }
+    }
+}
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+import java.util.*;
+
+public class array_input {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in); // array input taken
+        int size = sc.nextInt();
+        int number[] = new int[size];
+        int sum = 0;
+        // array declared
+
+        for (int i = 0; i < size; i++) { // array input taken
+            number[i] = sc.nextInt();
+            sum += number[i];
+        }
+
+        System.out.println(sum);
+
+    }
+
+}
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+import java.util.*;
+
+public class array_input {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in); // array input taken
+        int size = sc.nextInt();
+        int number[] = new int[size];
+        int sum = 0;
+        int avg=0;
+        // array declared
+
+        for (int i = 0; i < size; i++) { // array input taken
+            number[i] = sc.nextInt();
+            sum += number[i];
+            avg=sum/size;
+        }
+
+        System.out.println(avg);
+
+    }
+
+}
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+    
+
+
+ 
+
+
+
+
+
